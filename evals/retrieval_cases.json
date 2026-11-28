@@ -1,0 +1,38 @@
+[
+  {
+    "question": "Where do employees request annual leave?",
+    "expected_source": "document_01.md"
+  },
+  {
+    "question": "Can unused annual leave be carried over?",
+    "expected_source": "document_02.md"
+  },
+  {
+    "question": "How do I report a laptop or software issue?",
+    "expected_source": "document_06.md"
+  },
+  {
+    "question": "Where should an urgent system outage be reported?",
+    "expected_source": "document_07.md"
+  },
+  {
+    "question": "Should I share my password with support staff?",
+    "expected_source": "document_08.md"
+  },
+  {
+    "question": "What authentication is required for company accounts?",
+    "expected_source": "document_11.md"
+  },
+  {
+    "question": "What should employees do if they lose a company device?",
+    "expected_source": "document_15.md"
+  },
+  {
+    "question": "Who must approve business travel before booking?",
+    "expected_source": "document_16.md"
+  },
+  {
+    "question": "What should employees include with travel expenses?",
+    "expected_source": "document_17.md"
+  }
+]
